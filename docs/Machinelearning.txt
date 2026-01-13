@@ -1,0 +1,16 @@
+Machine Learning (ML) is a branch of artificial intelligence (AI) that enables computer systems to learn patterns from data and make decisions without being explicitly programmed. Unlike traditional software that follows fixed rules, ML models improve their accuracy over time as they are exposed to more information. 
+Core Types of Machine Learning
+Machine learning is primarily categorized by how the model learns: 
+Supervised Learning: The model is trained on labeled data (input-output pairs). It learns to map inputs to the correct "answer," such as identifying a cat in a photo or predicting house prices.
+Unsupervised Learning: The model analyzes unlabeled data to find hidden patterns or groupings (clustering) without human-provided answers. Common uses include customer segmentation and anomaly detection.
+Reinforcement Learning: An "agent" learns by interacting with an environment, receiving rewards for good actions and penalties for bad ones, similar to how a human learns through trial and error.
+Semi-Supervised Learning: A hybrid approach that uses a small amount of labeled data to guide the interpretation of a much larger unlabeled dataset. 
+The Machine Learning Lifecycle includes the below
+Building an ML model typically involves seven stages: 
+Data Collection: Gathering high-quality data relevant to the problem.
+Data Preparation: Cleaning, formatting, and handling missing values.
+Model Selection: Choosing the best algorithm for the specific task.
+Training: Feeding data into the algorithm to help it learn patterns.
+Evaluation: Testing the model on new data to ensure it can generalize.
+Hyperparameter Tuning: Refining settings to maximize performance.
+Deployment & Monitoring: Launching the model and tracking its performance for "model drift". 

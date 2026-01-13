@@ -1,0 +1,18 @@
+Cloud computing is the on-demand delivery of computing services—including servers, storage, databases, networking, and software—over the internet with pay-as-you-go pricing. By 2026, it has shifted from a disruptive technology to a business necessity, serving as the backbone for digital transformation and modern infrastructure. 
+Core Service Models
+Most cloud services are categorized into these primary models, often called the cloud computing "stack": 
+Software as a Service (SaaS): Delivers fully functional applications over the internet (e.g., Google Workspace, Salesforce, Slack). The provider manages everything, from infrastructure to software updates.
+Platform as a Service (PaaS): Provides a managed environment for developers to build, test, and deploy applications without managing the underlying infrastructure.
+Infrastructure as a Service (IaaS): Offers on-demand access to fundamental resources like virtual machines, storage, and networks. It provides the highest level of control over IT resources.
+Serverless Computing (FaaS): Allows developers to run code in response to specific events without managing any servers. It is highly scalable and only uses resources when triggered. 
+Deployment Models
+Deployment models define how cloud services are hosted and accessed: 
+Public Cloud: Services are owned by third-party providers (e.g., AWS, Microsoft Azure, Google Cloud) and shared among multiple organizations over the public internet.
+Private Cloud: Computing resources are dedicated exclusively to a single organization, offering enhanced security and control.
+Hybrid Cloud: Combines public and private clouds, allowing data and applications to be shared between them for greater flexibility.
+Multi-Cloud: Involves using services from two or more different cloud providers to avoid vendor lock-in and increase resilience. 
+Key Benefits
+Cost Efficiency: Replaces large upfront capital expenditures (CapEx) with manageable monthly operating expenditures (OpEx).
+Scalability & Elasticity: Resources can be scaled up or down instantly to meet fluctuating demand, such as traffic spikes during holiday seasons.
+Global Reach: Organizations can deploy applications in multiple geographic regions in minutes, reducing latency for end users.
+Business Continuity: Built-in redundancy and automatic backups across multiple locations minimize the risk of data loss and downtime. 
